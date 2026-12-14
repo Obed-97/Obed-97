@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="196" viewBox="0 0 1000 196">
+  <rect x="1" y="1" width="998" height="194" rx="4" fill="#eef3fb" stroke="#e0283c" stroke-width="1.5"/>
+  <rect x="1" y="1" width="6" height="194" fill="#e0283c"/>
+  <text x="30" y="40" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0e1f4d">Refonte de la chaîne de données de la Direction Culture.</text>
+  <text x="30" y="66" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2a44">Les tableaux de bord de la direction reposaient sur de nombreuses extractions Business Objects</text>
+  <text x="30" y="92" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2a44">et bases intermédiaires qui se répétaient, avec des erreurs à l'actualisation. J'ai diagnostiqué</text>
+  <text x="30" y="118" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2a44">chaque traitement, documenté le modèle de données, croisé les données internes avec des</text>
+  <text x="30" y="144" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2a44">référentiels externes (INSEE, SIREN) et proposé une base centrale unique servant les communes,</text>
+  <text x="30" y="170" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2a44">EPCI et départements, avec un plan de travail par étapes validé avec mon tuteur.</text>
+</svg>

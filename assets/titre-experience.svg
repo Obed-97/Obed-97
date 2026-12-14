@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="44" viewBox="0 0 1000 44">
+  <style>
+    .t { fill: #0e1f4d; }
+    .r { stroke: #c9d3ea; }
+    @media (prefers-color-scheme: dark) { .t { fill: #e6edf3; } .r { stroke: #3d4b6b; } }
+  </style>
+  <circle cx="8" cy="24" r="6" fill="#e0283c"/>
+  <text class="t" x="24" y="31" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="1.5">EXPÉRIENCE PROFESSIONNELLE</text>
+  <line class="r" x1="416" y1="24" x2="1000" y2="24" stroke-width="1.5"/>
+</svg>
