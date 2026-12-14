@@ -1,4 +1,3 @@
-<img src="assets/banner.svg" width="100%" alt="Obède De-djekounyom – Data Analyst">
 
 <img src="assets/titre-projets.svg" width="100%" alt="Projets data">
 
